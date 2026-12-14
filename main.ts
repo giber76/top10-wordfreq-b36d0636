@@ -24,6 +24,7 @@
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const name = readdirSync('/input').find((f) => f.endsWith('.in'));
+if (!name) process.exit(0);
 const buf = readFileSync('/input/' + name);
 const b = buf;
 const n = b.length;
